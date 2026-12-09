@@ -1,3 +1,7 @@
 [submodule "id3lib"]
 	path = id3lib
 	url = ../id3lib
+[submodule "ffmpeg"]
+	path = ffmpeg
+	url = git@github.com:cpp-port/ffmpeg
+	branch = main
