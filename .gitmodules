@@ -5,3 +5,7 @@
 	path = ffmpeg
 	url = git@github.com:cpp-port/ffmpeg
 	branch = main
+[submodule "mpg123"]
+	path = mpg123
+	url = ../mpg123
+	branch = main
